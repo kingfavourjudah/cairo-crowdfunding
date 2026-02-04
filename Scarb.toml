@@ -1,0 +1,19 @@
+[package]
+name = "havilah_crowdfunding"
+version = "0.1.0"
+edition = "2024_07"
+description = "Havilah Crowdfunding Platform - A decentralized fundraising solution on Starknet"
+authors = ["Havilah Team"]
+
+[dependencies]
+starknet = "2.9.2"
+openzeppelin_token = "0.20.0"
+
+[dev-dependencies]
+snforge_std = "0.56.0"
+
+[[target.starknet-contract]]
+casm = true
+
+[scripts]
+test = "snforge test"

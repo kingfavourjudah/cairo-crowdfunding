@@ -1,0 +1,21 @@
+# Build artifacts
+target/
+
+# Scarb lock file (optional, can be committed for reproducible builds)
+# Scarb.lock
+
+# Starknet Foundry cache
+.snfoundry_cache/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Claude Code settings
+.claude/
